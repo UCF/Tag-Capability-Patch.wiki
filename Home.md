@@ -20,3 +20,4 @@ This plugin adds a filter that checks the users capabilities prior to allowing t
 
 However, this check by default does not provide any feedback to the user that their tag has not been added. To correct this, additional JavaScript has been added to the New and Edit Posts screen which checks to see if a tag (or other taxonomy term) exists, removes it from the tag list if it does not and provides feedback to the user via a tooltip letting them know they do not have permission to add new terms.
 
+[[/images/Tooltip-Screenshot.png|Example of error message for unauthorized user adding new tag.]]
